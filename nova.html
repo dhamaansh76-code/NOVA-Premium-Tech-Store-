@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA | Premium Tech Store</title>
+    <link rel="stylesheet" href="nova.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">NOVA</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Store</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <div class="nav-icon">
+            <a href="#products">Search</a>
+            <button id="cart-toggle">
+                Cart (<span id="cart-count">0</span>)
+            </button>
+        </div>
+    </nav>
+
+    
+    <section class="main-body" id="home">
+
+        <div class="main-content">
+            <p class="tag">THE FUTURE OF TECHNOLOGY</p>
+
+            <h1>Technology.<br>Redefined.</h1>
+
+            <p class="des">
+                Discover premium gadgets designed
+                to elevate your everyday experience.
+            </p>
+
+            <a href="#products" class="main-btn">
+                Explore Collection
+            </a>
+        </div>
+
+        <div class="main-image">
+            <img src="photo.png" alt="Premium Smartphone">
+        </div>
+
+    </section>
+
+ 
+    <section class="product" id="products">
+
+        <div class="sec-heading">
+            <p>OUR COLLECTION</p>
+            <h2>Featured Products</h2>
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search products..."
+            >
+        </div>
+
+        <div class="pro-container">
+            <div class="pro-card">
+                <img src="phones.png" alt="Smartphone">
+
+                <h3>SmartPhones</h3>
+
+                <p>Power meets elegance</p>
+
+                <h4>₹49,999</h4>
+
+                <button class="buy-btn"
+                    data-name="SmartPhones"
+                    data-price="49999">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="pro-card">
+                <img src="headphone.png" alt="Headphones">
+
+                <h3>HeadPhones</h3>
+
+                <p>Experience every detail</p>
+
+                <h4>₹9,999</h4>
+
+                <button class="buy-btn"
+                    data-name="HeadPhones"
+                    data-price="9999">
+                    Add to Cart
+                </button>
+            </div>
+
+ 
+            <div class="pro-card">
+                <img src="watch.png" alt="Smart Watch">
+
+                <h3>Smart Watches</h3>
+
+                <p>Technology on your wrist</p>
+
+                <h4>₹4,999</h4>
+
+                <button class="buy-btn"
+                    data-name="Smart Watches"
+                    data-price="4999">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+        <p id="no-results">No products found.</p>
+
+    </section>
+
+    <!-- SHOPPING CART -->
+    <section class="cart-section" id="cart">
+
+        <div class="sec-heading">
+            <p>YOUR SHOPPING</p>
+            <h2>Shopping Cart</h2>
+        </div>
+
+        <div id="cart-items">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-total">
+            <h3>Total: ₹<span id="cart-total">0</span></h3>
+
+            <button id="checkout-btn">
+                Proceed to Checkout
+            </button>
+        </div>
+
+    </section>
+
+    <!-- OFFER SECTION -->
+    <section class="offer">
+
+        <div class="offer-content">
+
+            <p class="offer-tag">LIMITED TIME OFFER</p>
+
+            <h2>
+                Upgrade Your Tech.<br>
+                Upgrade Your Life.
+            </h2>
+
+            <p>
+                Get exclusive deals on selected premium gadgets.
+                Don't miss out on our special collection.
+            </p>
+
+            <a href="#products" class="offer-btn">
+                Shop Offers →
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <p class="about-tag">WHO WE ARE</p>
+
+        <h2>Technology Made for Tomorrow.</h2>
+
+        <p>
+            At NOVA, we believe technology should make life
+            simpler, smarter, and better. Explore our collection
+            of innovative gadgets designed for modern lifestyles.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>NOVA</h2>
+
+                <p>Technology that moves you forward.</p>
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#products">Store</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>Email: hello@nova.com</p>
+                <p>Phone: +91 9876543210</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 NOVA. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <a href="#home" class="top-btn">↑</a>
+
+    <script src="nova.js"></script>
+
+</body>
+</html>
